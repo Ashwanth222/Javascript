@@ -80,13 +80,15 @@ console.log(arr)
 console.log("arr.slice(4)" + arr.slice(4))
 console.log(arr.slice(-3))
 let sx = arr.splice(0,2)
-console.log(arr.splice(0,2))
 console.log(sx)
+console.log(arr.splice(0,2))
 
 let languages = ['C', 'C++', 'Java', 'JavaScript'];
 console.log(languages);
 console.log(languages.splice(1, 1, 'Python'));
+console.log(languages);
 console.log(languages.splice(2,1,'C#','Swift','Go'))
+console.log(languages);
 const fruits = ["Banana", "Orange", "Apple", "Mango"];
 
 // At position 2, add "Lemon" and "Kiwi"
